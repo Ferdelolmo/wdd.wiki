@@ -58,3 +58,14 @@ git add docs
 git commit -m "adding a URL"
 git push
 
+git remote -v
+git remote set-url origin https://github.com/Ferdelolmo/wdd.git
+git remote add origin https://github.com/Ferdelolmo/wdd.git
+git fetch origin
+**If you want to ensure you get updates from a specific remote branch (main, testing, etc):**
+git fetch origin
+git checkout main
+git merge origin/testing    
+git push origin main   or if it doesn't work git push --force origin main                                   
+
+
